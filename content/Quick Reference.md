@@ -2,25 +2,24 @@
 title: "Quick Reference"
 ---
 ## Current situation
-- [[Dhor Shortfoot]] is alone inside [[The Half-Sunk Crypt]], where he has just thrown fire onto the platform around the altar.
-- [[Oren Pike]] is bound on the altar, and [[Brother Tamas]] has a knife raised over him.
-- [[Asha]] is outside the crypt with [[Vex]] and [[Truman]], who are unconscious.
-- [[Jory Moss]] was taken by the Brotherhood of Ash.
-- Ravens are attacking [[The Moss Farm]].
+- The party is inside [[The Warriors' Crypt]], in its first room: floor channels meet at a dry stone basin, under a mural of masked soldiers fed from a well. Singing comes from further in.
+- [[Asha]] is badly hurt and out of spells.
+- [[Silas Venn|Silas]] and a giant went into the crypt ahead of them.
+- [[Dhor Shortfoot]] has a small bell from [[Oren Pike]], which Ned said might help.
+- [[The Pilgrims' Bridge]] still stands. The procession of the dead is on the trail behind them.
 
 ## People
-- **[[Oren Pike]]:** cemetery keeper, bound on the altar in the crypt.
-- **[[Brother Tamas]]:** leads the singers' ritual over Oren.
-- **[[Ned Barrow]]:** Oren's apprentice; came with the party to the crypt.
-- **[[Tamsin Pike]]:** the bride, searching for Jory.
+- **[[Silas Venn]]:** Oren's former apprentice and Truman's old friend, behind the singers. Dressed in white.
+- **[[Oren Pike]]:** the cemetery keeper, freed; waiting by an old bell in the cemetery.
+- **[[Ned Barrow]]:** Oren's apprentice; guided the party up the keepers' cut, then left.
+- **[[Brother Tamas]]:** led the ritual over Oren; died in the burning crypt.
+- **[[Tamsin Pike]]:** the bride, Oren's daughter, searching for Jory.
 - **[[Jory Moss]]:** the groom, held by the Brotherhood.
-- **[[Pella Moss]]:** Jory's mother, whose farm is under attack.
 - **[[Brannic Holt|Brazier Brannic Holt]]:** leader of the Brotherhood in town.
-- **[[Mira Vale]]:** the healer, whose patients were taken.
 
 ## Places
-- **[[Hollowmere Cemetery]]:** where the dead rose.
-- **[[The Half-Sunk Crypt]]:** an old crypt in the cemetery, where Oren is held.
+- **[[The Warriors' Crypt]]:** an ancient crypt in the hill past the bridge, where warriors were buried before Hollowmere was built.
+- **[[The Pilgrims' Bridge]]:** a stone bridge over a gorge on the trail, damaged but standing.
+- **[[The Old Pilgrims' Trail]]:** climbs from the cemetery into the hills.
+- **[[The Half-Sunk Crypt]]:** the old crypt in the cemetery, burned.
 - **[[The Abandoned Monastery]]:** to the south-west; its bell rang before the dead rose.
-- **[[The Tithe Hall]]:** where the Brotherhood is staying.
-- **[[The Tall Building to the South-East]]:** where a giant raven took Granny Agnes's body.
