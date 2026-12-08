@@ -1,4 +1,6 @@
 ---
 title: "The Warriors' Crypt"
 ---
-An ancient crypt dug into the hill past [[The Pilgrims' Bridge]], far older than [[The Half-Sunk Crypt]]. [[Oren Pike]] said warriors were buried there from before Hollowmere was built, and that only he, [[Ned Barrow]] and [[Silas Venn|Silas]] ever went to tend it. Its great front doors had been broken apart. In the first room, narrow channels in the floor meet at a wide, dry stone basin, under a mural of soldiers in blank masks kneeling with a hand in a channel, and something pouring down to them from a well.
+- Ancient crypt in the hill past [[The Pilgrims' Bridge]], where warriors were buried before Hollowmere was built. Only [[Oren Pike|Oren]], [[Ned Barrow|Ned]] and [[Silas Venn|Silas]] used to tend it.
+- Its mural shows masked soldiers, and robed figures with small bells like Oren's.
+- Inside: freezing mist that fears fire, a huge bell the cultists were cutting down so the sleepers would rise, and a room with a lit well, where Silas is.

@@ -1,6 +1,16 @@
 ---
 title: "Previous Recaps"
 ---
+## Session 3
+- [[Dhor Shortfoot]]'s fire caught lines of wax across the crypt floor. Dhor cut [[Oren Pike]] free and, timing it to [[Brother Tamas]]'s song, got him out through the flames. Tamas died inside.
+- Outside, [[Asha]] killed a fleeing singer and hid the unconscious [[Vex]] and [[Truman]] from a skeleton until Dhor destroyed it.
+- Vex dreamed of a warm table among the dead and burned his way out. Truman dreamed of drinking with his old friend [[Silas Venn|Silas]], who had turned bitter, and rang a bell to wake.
+- Oren named Silas as the one behind it all, and said the singers had taken the giants up [[The Old Pilgrims' Trail]] to [[The Warriors' Crypt|a far older crypt]] past the bridge.
+- Oren whispered part of the keepers' secret to Dhor: *"beware the white masks, and beware the thousand-faced king."*
+- [[Ned Barrow]] led the party up [[The Keepers' Cut]], past a procession of the town's dead.
+- At [[The Pilgrims' Bridge]], the party killed two singers and the one-armed giant smashing the bridge. Silas watched from the ridge with a second giant, then went on.
+- Ned gave Dhor a small bell from Oren and left. The party went into the warriors' crypt by its broken front door.
+
 ## Session 2
 - In the [[Hollowmere Cemetery]], the party found two zombies hauling a sledge with a huge forearm and hand on it, guarded by skeletons, with two [[The Cultists|singers in grey robes]] walking beside it.
 - The party destroyed the skeletons and zombies. Both singers fled into the woods, and the sledge was left at the cemetery's back gate.

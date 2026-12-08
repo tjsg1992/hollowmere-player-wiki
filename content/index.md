@@ -2,7 +2,7 @@
 title: "Tavelin — Player Wiki"
 ---
 - [[Quick Reference]]
-- [[Session 3 Recap]]
+- [[Session 4 Recap]]
 - [[Previous Recaps]]
 
 ## The party
@@ -24,8 +24,7 @@ title: "Tavelin — Player Wiki"
 - [[Hollowmere]]
   - [[Hollowmere Chapel]] · [[Hollowmere Cemetery]] · [[The Half-Sunk Crypt]] · [[The Inn]] · [[Mira's House]] · [[The Tithe Hall]] · [[The Moss Farm]]
 - [[The Old Pilgrims' Trail]]
-  - [[The Keepers' Cut]] · [[The Pilgrims' Bridge]] · [[The Warriors' Crypt]]
-- [[The Abandoned Monastery]]
+  - [[The Keepers' Cut]] · [[The Pilgrims' Bridge]] · [[The Warriors' Crypt]]- [[The Abandoned Monastery]]
 - [[The Tall Building to the South-East]]
 
 ## Groups
