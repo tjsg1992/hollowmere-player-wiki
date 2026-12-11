@@ -1,0 +1,11 @@
+---
+title: "Session 5 Recap"
+---
+- [[Asha]] walked into the room with the lit well dressed as a cultist, and the others crept in behind her.
+- [[Vex]] killed [[Silas Venn|Silas]] with an arrow to the forehead. The light in the floor drained back down the well, and the armoured figure with the blank white face fell.
+- [[Truman]] took Silas's gold, shared it, and his white cloak, a magic cloak that protects its wearer. He laid Silas in a stone coffin by the well.
+- Past the well is a long hall of sealed tombs, each holding a warrior in ancient armour and a blank white mask, under a carving of a king with many faces. Asha took the warriors' standard, a pole topped with a white mask.
+- On the way down the party saw the last cultists leaving over the hills, and ravens feeding on the dead giant at [[The Pilgrims' Bridge]].
+- At the cemetery [[Oren Pike|Oren]] gave [[Dhor Shortfoot]] the small bell to keep, and [[Ned Barrow|Ned]] said the Brotherhood had taken [[Tamsin Pike|Tamsin]] into [[The Old Pesthouse|the old pesthouse]].
+- [[Nessa Tern|Nessa]] knew the white masks from a friend's story about [[Varrowdale]], a town three days west.
+- The party stopped on the way back into town, set on the pesthouse first, then the watchtower, then Varrowdale.

@@ -2,21 +2,22 @@
 title: "Quick Reference"
 ---
 ## Current situation
-- The party is deep in [[The Warriors' Crypt]], unseen at the door of a room with a lit well.
-- [[Silas Venn|Silas]] is inside, beside a figure in ancient armour with a blank white face.
-- Both giants are dead.
-- [[Dhor Shortfoot]] carries the small bell from [[Oren Pike]]; the same bells are carved on the crypt's mural.
+- The party is walking back into [[Hollowmere]] from the cemetery at first light, after a night in [[The Warriors' Crypt]].
+- [[Silas Venn|Silas]] is dead, and his cultists have left over the hills.
+- The Brotherhood holds [[Tamsin Pike|Tamsin]] and [[Jory Moss|Jory]] in [[The Old Pesthouse|the old pesthouse]].
+- The party plans the pesthouse first, then the watchtower, then [[Varrowdale]].
+- [[Dhor Shortfoot]] keeps Oren's small bell, [[Truman]] wears Silas's white cloak, and [[Asha]] has the warriors' masked standard.
 
 ## People
-- **[[Silas Venn]]:** Oren's former apprentice and Truman's old friend, behind the cultists.
-- **The armoured figure:** with Silas; ancient armour, blank white face.
-- **[[Oren Pike]]:** the cemetery keeper, freed; waiting by an old bell in the cemetery. Warned Dhor to beware the white masks and the thousand-faced king.
-- **[[Ned Barrow]]:** Oren's apprentice; guided the party up the keepers' cut, then left.
-- **[[Tamsin Pike]]:** the bride, Oren's daughter, searching for Jory.
+- **[[Oren Pike]]:** the cemetery keeper, Tamsin's father; hurt, going home in Nessa's cart. Gave Dhor the bell to keep.
+- **[[Ned Barrow]]:** Oren's apprentice; brought the news that Tamsin was taken.
+- **[[Nessa Tern]]:** a former wagoner; told the party about Varrowdale.
+- **[[Tamsin Pike]]:** the bride, Oren's daughter, held in the pesthouse.
 - **[[Jory Moss]]:** the groom, held by the Brotherhood.
 - **[[Brannic Holt|Brazier Brannic Holt]]:** leader of the Brotherhood in town.
 
 ## Places
-- **[[The Warriors' Crypt]]:** an ancient crypt in the hill past the bridge, where warriors were buried before Hollowmere was built.- **[[The Pilgrims' Bridge]]:** a stone bridge over a gorge on the trail, damaged but standing.
-- **[[The Old Pilgrims' Trail]]:** climbs from the cemetery into the hills.
+- **[[The Old Pesthouse]]:** where the Brotherhood holds its prisoners.
+- **[[The Warriors' Crypt]]:** an ancient crypt in the hill past the bridge; Silas lies there now.
+- **[[Varrowdale]]:** a town three days west, overrun by the dead.
 - **[[The Abandoned Monastery]]:** to the south-west; its bell rang before the dead rose.

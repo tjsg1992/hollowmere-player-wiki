@@ -1,6 +1,13 @@
 ---
 title: "Previous Recaps"
 ---
+## Session 4
+- The party went deeper into [[The Warriors' Crypt]].
+- The crypt's mural shows robed figures with small bells like Oren's, which [[Dhor Shortfoot]] carries. When Dhor rang it, something about [[Truman]] seemed to clear a little.
+- The party killed the cultists cutting down a huge bell so the sleepers would rise, and the second giant.
+- [[Vex]] got his own longbow back from a cultist.
+- The party stopped unseen at the door of a room with a lit well, where [[Silas Venn|Silas]] stands beside a figure in ancient armour with a blank white face.
+
 ## Session 3
 - [[Dhor Shortfoot]]'s fire caught lines of wax across the crypt floor. Dhor cut [[Oren Pike]] free and, timing it to [[Brother Tamas]]'s song, got him out through the flames. Tamas died inside.
 - Outside, [[Asha]] killed a fleeing singer and hid the unconscious [[Vex]] and [[Truman]] from a skeleton until Dhor destroyed it.
@@ -12,7 +19,7 @@ title: "Previous Recaps"
 - Ned gave Dhor a small bell from Oren and left. The party went into the warriors' crypt by its broken front door.
 
 ## Session 2
-- In the [[Hollowmere Cemetery]], the party found two zombies hauling a sledge with a huge forearm and hand on it, guarded by skeletons, with two [[The Cultists|singers in grey robes]] walking beside it.
+- In the [[Hollowmere Cemetery]], the party found two zombies hauling a sledge with a huge forearm and hand on it, guarded by skeletons, with two [[The Grey Choir|singers in grey robes]] walking beside it.
 - The party destroyed the skeletons and zombies. Both singers fled into the woods, and the sledge was left at the cemetery's back gate.
 - The arm had been restored by necromancy: new flesh knitted over old bone.
 - One singer let slip that [[Brother Tamas]] had the keeper at the crypt.

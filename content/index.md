@@ -2,7 +2,7 @@
 title: "Tavelin — Player Wiki"
 ---
 - [[Quick Reference]]
-- [[Session 4 Recap]]
+- [[Session 5 Recap]]
 - [[Previous Recaps]]
 
 ## The party
@@ -18,16 +18,18 @@ title: "Tavelin — Player Wiki"
 
 **The Brotherhood of Ash:** [[Brannic Holt|Brazier Brannic Holt]]
 
-**The Cultists:** [[Silas Venn]] · [[Brother Tamas]]
+**The Grey Choir:** [[Silas Venn]] · [[Brother Tamas]]
 
 ## Places
 - [[Hollowmere]]
-  - [[Hollowmere Chapel]] · [[Hollowmere Cemetery]] · [[The Half-Sunk Crypt]] · [[The Inn]] · [[Mira's House]] · [[The Tithe Hall]] · [[The Moss Farm]]
+  - [[Hollowmere Chapel]] · [[Hollowmere Cemetery]] · [[The Half-Sunk Crypt]] · [[The Inn]] · [[Mira's House]] · [[The Tithe Hall]] · [[The Moss Farm]] · [[The Old Pesthouse]]
 - [[The Old Pilgrims' Trail]]
-  - [[The Keepers' Cut]] · [[The Pilgrims' Bridge]] · [[The Warriors' Crypt]]- [[The Abandoned Monastery]]
+  - [[The Keepers' Cut]] · [[The Pilgrims' Bridge]] · [[The Warriors' Crypt]]
+- [[The Abandoned Monastery]]
 - [[The Tall Building to the South-East]]
+- [[Varrowdale]]
 
 ## Groups
 - [[The Brotherhood of Ash]]
 - [[The Ravens]]
-- [[The Cultists]]
+- [[The Grey Choir]]
